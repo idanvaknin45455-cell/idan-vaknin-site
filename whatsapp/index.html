@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>סוכן וואטסאפ מוכן תוך 5 ימי עבודה | BizMind AI</title>
+  <meta name="description" content="עידן וקנין מקים לעסקים קטנים סוכן וואטסאפ בעברית תוך 5 ימי עבודה, במחיר קבוע. מנוי הפלטפורמה משולם ישירות לספק.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700&family=Assistant:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #1c1916;
+      --muted: #5c574f;
+      --line: #e4ddd3;
+      --paper: #f6f1ea;
+      --card: #fffcf8;
+      --navy: #16303a;
+      --navy-2: #1e4552;
+      --gold: #c9842a;
+      --gold-soft: #f3e3c8;
+      --whatsapp: #128c4a;
+      --whatsapp-hover: #0e743d;
+      --white: #fff;
+      --shadow: 0 12px 40px rgba(22, 48, 58, 0.08);
+      --radius: 18px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Assistant, "Segoe UI", Tahoma, sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.7;
+      font-size: 18px;
+    }
+    h1, h2, h3, .brand {
+      font-family: "Frank Ruhl Libre", "Times New Roman", serif;
+      line-height: 1.25;
+      font-weight: 700;
+    }
+    a { color: inherit; }
+    img { max-width: 100%; }
+    .wrap { width: min(1100px, calc(100% - 40px)); margin-inline: auto; }
+    header {
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(246, 241, 234, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav {
+      display: flex; align-items: center; justify-content: space-between;
+      min-height: 72px; gap: 16px;
+    }
+    .brand { font-size: 1.25rem; letter-spacing: -0.02em; text-decoration: none; }
+    .brand span { color: var(--gold); }
+    .nav-links { display: flex; gap: 22px; align-items: center; font-size: 0.95rem; font-weight: 600; color: var(--muted); }
+    .nav-links a { text-decoration: none; }
+    .nav-links a:hover { color: var(--ink); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      background: var(--whatsapp); color: var(--white);
+      text-decoration: none; font-weight: 700;
+      border-radius: 999px; padding: 12px 22px;
+      border: 0; cursor: pointer; transition: background .15s ease, transform .15s ease;
+    }
+    .btn:hover { background: var(--whatsapp-hover); transform: translateY(-1px); }
+    .btn-light { background: var(--white); color: var(--navy); border: 1px solid var(--line); }
+    .btn-light:hover { background: var(--gold-soft); }
+    .btn-navy { background: var(--navy); }
+    .btn-navy:hover { background: var(--navy-2); }
+    .hero {
+      padding: 72px 0 56px;
+      display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 48px; align-items: center;
+    }
+    .eyebrow {
+      display: inline-block; font-size: 0.82rem; font-weight: 700;
+      letter-spacing: 0.08em; color: var(--navy); background: var(--gold-soft);
+      padding: 6px 12px; border-radius: 999px; margin-bottom: 18px;
+    }
+    h1 { font-size: clamp(2.1rem, 4.4vw, 3.4rem); margin-bottom: 18px; }
+    .lede { font-size: 1.2rem; color: var(--muted); max-width: 38em; margin-bottom: 28px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .hero-card {
+      background: var(--navy); color: #f3efe8; border-radius: 28px;
+      padding: 32px 28px; box-shadow: var(--shadow);
+    }
+    .hero-card h2 { color: var(--white); font-size: 1.45rem; margin-bottom: 8px; }
+    .price-lg { font-size: 3rem; font-weight: 700; letter-spacing: -0.03em; color: #f0c57a; line-height: 1; margin: 12px 0 6px; }
+    .price-lg small { font-size: 1rem; color: #d9d0c4; font-family: Assistant, sans-serif; font-weight: 600; }
+    .hero-card p { color: #d5cbbd; font-size: 1rem; }
+    .hero-card ul { margin: 18px 0 0; padding: 0 18px 0 0; color: #efe8dc; }
+    .hero-card li { margin: 8px 0; }
+    section { padding: 72px 0; }
+    section.alt { background: #efe8de; }
+    .section-kicker { color: var(--gold); font-weight: 700; font-size: 0.9rem; margin-bottom: 8px; }
+    h2 { font-size: clamp(1.7rem, 3vw, 2.3rem); margin-bottom: 14px; }
+    .intro { color: var(--muted); max-width: 42em; margin-bottom: 32px; }
+    .grid-3, .grid-2, .steps { display: grid; gap: 18px; }
+    .grid-3 { grid-template-columns: repeat(3, 1fr); }
+    .grid-2 { grid-template-columns: repeat(2, 1fr); }
+    .card {
+      background: var(--card); border: 1px solid var(--line);
+      border-radius: var(--radius); padding: 24px; box-shadow: var(--shadow);
+    }
+    .card h3 { font-size: 1.25rem; margin-bottom: 8px; }
+    .num {
+      width: 36px; height: 36px; border-radius: 50%;
+      background: var(--navy); color: var(--white);
+      display: inline-flex; align-items: center; justify-content: center;
+      font-weight: 700; font-size: 0.95rem; margin-bottom: 12px;
+    }
+    .steps { grid-template-columns: repeat(5, 1fr); }
+    .step { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 16px; }
+    .step strong { display: block; margin-bottom: 6px; }
+    .step p { color: var(--muted); font-size: 0.95rem; }
+    .price-box {
+      display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 18px; align-items: stretch;
+    }
+    .price-main { background: var(--navy); color: #f3efe8; border-radius: 24px; padding: 32px; }
+    .price-main h3 { color: #fff; font-size: 1.6rem; }
+    .price-main .price-lg { margin: 10px 0; }
+    .fine { color: #cfc4b4; font-size: 0.95rem; margin-top: 14px; }
+    .side-price { display: grid; gap: 18px; }
+    .proof { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .proof a.more { color: var(--navy); font-weight: 700; text-decoration: none; display: inline-block; margin-top: 10px; }
+    .proof a.more:hover { color: var(--gold); }
+    .faq details {
+      background: var(--card); border: 1px solid var(--line);
+      border-radius: 14px; padding: 14px 18px; margin-bottom: 10px;
+    }
+    .faq summary { cursor: pointer; font-weight: 700; }
+    .faq details p { color: var(--muted); margin-top: 8px; }
+    .cta-band {
+      background: var(--navy); color: #f3efe8; border-radius: 28px;
+      padding: 48px 36px; text-align: center; box-shadow: var(--shadow);
+    }
+    .cta-band h2 { color: #fff; }
+    .cta-band p { color: #d5cbbd; margin: 10px auto 22px; max-width: 34em; }
+    footer {
+      border-top: 1px solid var(--line); padding: 28px 0 40px;
+      color: var(--muted); font-size: 0.95rem;
+      display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+    }
+    footer a { color: var(--navy); font-weight: 600; text-decoration: none; }
+    .mobile-cta {
+      display: none; position: fixed; bottom: 16px; left: 16px; right: 16px; z-index: 30;
+    }
+    .mobile-cta .btn { width: 100%; padding: 16px; box-shadow: 0 10px 30px rgba(18, 140, 74, 0.35); }
+    @media (max-width: 900px) {
+      .hero, .price-box, .proof, .steps, .grid-3, .grid-2 { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .hero { padding: 40px 0 32px; }
+      section { padding: 52px 0; }
+      .mobile-cta { display: block; }
+      body { padding-bottom: 84px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="https://idanvaknin.com/">BizMind <span>AI</span></a>
+      <nav class="nav-links">
+        <a href="#what">מה כלול</a>
+        <a href="#how">איך זה עובד</a>
+        <a href="#price">מחיר</a>
+        <a href="#proof">דוגמאות</a>
+        <a href="#faq">שאלות</a>
+      </nav>
+      <a class="btn" href="https://wa.me/972508822380?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A2%D7%9C%20%D7%97%D7%91%D7%99%D7%9C%D7%AA%20%D7%A1%D7%95%D7%9B%D7%9F%20%D7%94%D7%95%D7%95%D7%90%D7%98%D7%A1%D7%90%D7%A4%20%D7%91-5%20%D7%99%D7%9E%D7%99%20%D7%A2%D7%91%D7%95%D7%93%D7%94">דבר איתי בוואטסאפ</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap hero">
+      <div>
+        <p class="eyebrow">חבילת הקמה במחיר קבוע</p>
+        <h1>סוכן וואטסאפ מוכן תוך 5 ימי עבודה</h1>
+        <p class="lede">נרשמת לניסיון חינם של מערכת וואטסאפ, ונתקעת בהקמה? אני בונה לך סוכן שעונה ללקוחות בעברית, אוסף פרטים, קובע תורים או מעביר לנציג — במחיר קבוע, בלי הפתעות.</p>
+        <div class="hero-actions">
+          <a class="btn" href="https://wa.me/972508822380?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A2%D7%9C%20%D7%97%D7%91%D7%99%D7%9C%D7%AA%20%D7%A1%D7%95%D7%9B%D7%9F%20%D7%94%D7%95%D7%95%D7%90%D7%98%D7%A1%D7%90%D7%A4%20%D7%91-5%20%D7%99%D7%9E%D7%99%20%D7%A2%D7%91%D7%95%D7%93%D7%94">לשיחת התאמה קצרה</a>
+          <a class="btn btn-light" href="#price">לראות את המחיר</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <h2>הקמה חד-פעמית</h2>
+        <div class="price-lg">1,490 ₪ <small>ל-3 הלקוחות הראשונים</small></div>
+        <p>אחר כך 2,490 ₪. מנוי הפלטפורמה משולם ישירות לספק, ולא נכלל במחיר ההקמה.</p>
+        <ul>
+          <li>5 ימי עבודה ממפגש האפיון עד השקה</li>
+          <li>שבועיים תיקונים אחרי העלייה לאוויר</li>
+          <li>ליווי חודשי אופציונלי ב-290 ₪</li>
+        </ul>
+      </aside>
+    </div>
+
+    <section class="alt" id="problem">
+      <div class="wrap">
+        <p class="section-kicker">הבעיה</p>
+        <h2>המערכת טובה. מה שחסר הוא מי שבונה את השיחה.</h2>
+        <p class="intro">יש מערכות וואטסאפ מצוינות בעברית, וגם ניסיון חינם. עסקים נרשמים, ואז נתקעים: הבוט לא יודע מה לשאול, לא מעביר לאדם בזמן, ולא מכיר את המחירים או את שעות הפעילות. הפניות הולכות לאיבוד בדיוק במקום שבו הלקוח כבר כתב.</p>
+        <div class="grid-3">
+          <article class="card">
+            <h3>פניות בלי מענה</h3>
+            <p>הודעות מגיעות אחרי שעות, באמצע טיפול, או כשאין מי שיושב על הוואטסאפ. חלקן פשוט נעלמות.</p>
+          </article>
+          <article class="card">
+            <h3>בוט כללי מדי</h3>
+            <p>בלי תסריט ובסיס ידע של העסק, הבוט עונה תשובות כלליות ומעצבן לקוחות במקום לעזור.</p>
+          </article>
+          <article class="card">
+            <h3>הקמה שנעצרת</h3>
+            <p>הניסיון החינם נגמר, החיבור ליומן או ל-CRM לא הושלם, ואף אחד לא בדק את השיחה לפני שהלקוחות פגשו אותה.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="what">
+      <div class="wrap">
+        <p class="section-kicker">מה מקבלים</p>
+        <h2>סוכן מוכן, בעברית, בטון של העסק שלכם</h2>
+        <p class="intro">החבילה מכסה את כל מה שצריך כדי לעלות לאוויר תוך 5 ימי עבודה, ולא להשאיר אתכם לבד ביום שאחרי.</p>
+        <div class="grid-2">
+          <article class="card"><div class="num">1</div><h3>שיחת אפיון של שעה</h3><p>על העסק, השאלות שחוזרות, המחירים, ומתי צריך להעביר לנציג.</p></article>
+          <article class="card"><div class="num">2</div><h3>תסריטי שיחה ובסיס ידע</h3><p>כתיבה בעברית, בטון שלכם, כולל הודעת פתיחה ומה קורה כשהבוט לא יודע לענות.</p></article>
+          <article class="card"><div class="num">3</div><h3>חיבור למערכות</h3><p>חיבור למספר הוואטסאפ של העסק, ולטופסים, ליומן או ל-CRM לפי הצורך.</p></article>
+          <article class="card"><div class="num">4</div><h3>בדיקות והדרכה</h3><p>בודקים יחד שהשיחה עובדת, ואז הדרכה של 45 דקות לצוות שלכם.</p></article>
+          <article class="card"><div class="num">5</div><h3>שבועיים של תיקונים</h3><p>אחרי ההשקה יש שבועיים לכוון ניסוחים, שעות פעילות ומקרים שצצו בשימוש אמיתי.</p></article>
+          <article class="card"><div class="num">+</div><h3>ליווי חודשי, אם תרצו</h3><p>290 ₪ לחודש לליווי שוטף. זה אופציונלי, ולא חובה כדי לקבל את ההקמה.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="how">
+      <div class="wrap">
+        <p class="section-kicker">איך זה עובד</p>
+        <h2>חמישה ימי עבודה, בלי תהליך מסורבל</h2>
+        <p class="intro">אחרי שיחת האפיון אני בונה, מחבר ובודק איתכם. אתם לא צריכים לנהל פרויקט פיתוח.</p>
+        <div class="steps">
+          <div class="step"><div class="num">1</div><strong>אפיון</strong><p>שיחה של שעה. ממנה נגזר התסריט.</p></div>
+          <div class="step"><div class="num">2</div><strong>בנייה</strong><p>תסריטים, בסיס ידע וטון הדיבור של העסק.</p></div>
+          <div class="step"><div class="num">3</div><strong>חיבור</strong><p>מספר הוואטסאפ, טפסים, יומן או CRM.</p></div>
+          <div class="step"><div class="num">4</div><strong>בדיקה</strong><p>סימולציות איתכם, ותיקון לפני עלייה לאוויר.</p></div>
+          <div class="step"><div class="num">5</div><strong>השקה</strong><p>הדרכה של 45 דקות, ואז שבועיים תיקונים.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="price">
+      <div class="wrap">
+        <p class="section-kicker">מחיר</p>
+        <h2>מחיר קבוע להקמה. בלי הפתעות בסוף.</h2>
+        <div class="price-box">
+          <div class="price-main">
+            <h3>הקמה חד-פעמית</h3>
+            <div class="price-lg">1,490 ₪</div>
+            <p>מחיר ל-3 הלקוחות הראשונים. אחר כך 2,490 ₪.</p>
+            <p class="fine">המחירים לפני מע"מ, אם חל. המחיר כולל אפיון, תסריטים, חיבור, בדיקות, הדרכה ושבועיים תיקונים. הוא לא כולל את מנוי הפלטפורמה.</p>
+          </div>
+          <div class="side-price">
+            <article class="card">
+              <h3>מנוי הפלטפורמה</h3>
+              <p>אתם משלמים ישירות לספק שבחרתם (למשל מערכת וואטסאפ או CRM). אני לא מוסיף עמלה על המנוי הזה.</p>
+            </article>
+            <article class="card">
+              <h3>ליווי חודשי אופציונלי</h3>
+              <p>290 ₪ לחודש, אם תרצו המשך ליווי אחרי שבועיים התיקונים. אפשר להתחיל בלי זה.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="proof">
+      <div class="wrap">
+        <p class="section-kicker">דוגמאות אמיתיות</p>
+        <h2>לא מצגות. סוכן שעובד, והדגמה שאפשר לראות.</h2>
+        <p class="intro">כאן מפורטות רק דוגמאות שקיימות בפועל. אין כאן המצאת תוצאות או שמות לקוחות.</p>
+        <div class="proof">
+          <article class="card">
+            <h3>מאיה, ב-LEE Nails</h3>
+            <p>סוכן וואטסאפ בעברית שעובד בפעילות אצל LEE Nails. הוא מטפל בתקשורת עם לקוחות ובקביעת תורים מקצה לקצה, ומסתנכרן ל-CRM.</p>
+          </article>
+          <article class="card">
+            <h3>רותי, לקליניקות ומכונים</h3>
+            <p>הדגמה של סוכן לקליניקות ומכונים רפואיים: מענה, תיאום וניהול הפניות בעברית.</p>
+            <a class="more" href="https://idanvaknin.com/ruti/" target="_blank" rel="noopener">לצפות בהדגמה של רותי</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="who">
+      <div class="wrap">
+        <p class="section-kicker">למי זה מתאים</p>
+        <h2>עסקים קטנים שמקבלים פניות בוואטסאפ ומפספסים חלק מהן</h2>
+        <p class="intro">מוסכים, קליניקות, חוגים, סוכני נדל"ן וחנויות. אם כבר יש לכם ניסיון חינם במערכת, או מספר עסקי שצריך סוכן מסודר — זה בדיוק המקום.</p>
+      </div>
+    </section>
+
+    <section class="alt" id="faq">
+      <div class="wrap">
+        <p class="section-kicker">שאלות נפוצות</p>
+        <h2>בלי אותיות קטנות מיותרות</h2>
+        <div class="faq">
+          <details open>
+            <summary>מה כלול ב-1,490 ₪?</summary>
+            <p>שיחת אפיון של שעה, כתיבת תסריטי שיחה ובסיס ידע בעברית, חיבור למספר הוואטסאפ ולטופסים / יומן / CRM לפי הצורך, בדיקות משותפות, הדרכה של 45 דקות, ושבועיים תיקונים אחרי ההשקה.</p>
+          </details>
+          <details>
+            <summary>מי משלם על המערכת עצמה?</summary>
+            <p>אתם. מנוי הפלטפורמה משולם ישירות לספק, ולא כלול במחיר ההקמה.</p>
+          </details>
+          <details>
+            <summary>צריך כבר מערכת וואטסאפ לפני שמתחילים?</summary>
+            <p>לא חובה. אפשר להתחיל אחרי שנרשמתם לניסיון חינם, או אם כבר יש לכם מערכת פעילה שצריך להקים כמו שצריך. את החיבור עצמו עושים על המספר של העסק.</p>
+          </details>
+          <details>
+            <summary>כמה זמן זה לוקח באמת?</summary>
+            <p>5 ימי עבודה, משיחת האפיון עד ההשקה. אחר כך יש שבועיים לתיקונים.</p>
+          </details>
+          <details>
+            <summary>מה קורה אחרי שבועיים התיקונים?</summary>
+            <p>אפשר להמשיך לבד, או לקחת ליווי חודשי אופציונלי ב-290 ₪.</p>
+          </details>
+          <details>
+            <summary>למי המחיר של 1,490 ₪ תקף?</summary>
+            <p>ל-3 הלקוחות הראשונים. אחר כך מחיר ההקמה הוא 2,490 ₪. המחירים לפני מע"מ, אם חל.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="cta-band">
+          <h2>רוצים סוכן שעונה כמו העסק שלכם?</h2>
+          <p>כתבו לי בוואטסאפ. נבין אם החבילה מתאימה, ונקבע שיחת אפיון.</p>
+          <a class="btn" href="https://wa.me/972508822380?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A2%D7%9C%20%D7%97%D7%91%D7%99%D7%9C%D7%AA%20%D7%A1%D7%95%D7%9B%D7%9F%20%D7%94%D7%95%D7%95%D7%90%D7%98%D7%A1%D7%90%D7%A4%20%D7%91-5%20%D7%99%D7%9E%D7%99%20%D7%A2%D7%91%D7%95%D7%93%D7%94">שליחה לעידן בוואטסאפ</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="wrap">
+    <footer>
+      <div>עידן וקנין · BizMind AI</div>
+      <div><a href="https://idanvaknin.com/">idanvaknin.com</a></div>
+    </footer>
+  </div>
+
+  <div class="mobile-cta">
+    <a class="btn" href="https://wa.me/972508822380?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A2%D7%9C%20%D7%97%D7%91%D7%99%D7%9C%D7%AA%20%D7%A1%D7%95%D7%9B%D7%9F%20%D7%94%D7%95%D7%95%D7%90%D7%98%D7%A1%D7%90%D7%A4%20%D7%91-5%20%D7%99%D7%9E%D7%99%20%D7%A2%D7%91%D7%95%D7%93%D7%94">דבר איתי בוואטסאפ</a>
+  </div>
+</body>
+</html>
