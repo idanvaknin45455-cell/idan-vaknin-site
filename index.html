@@ -386,6 +386,14 @@ section{padding-block:clamp(80px,11vw,150px);position:relative}
 .reach .line{display:flex;align-items:center;gap:14px;padding:10px 10px 10px 18px;padding-inline-start:18px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.02)}
 .reach .line span{font-size:13px;color:var(--muted)}
 .reach .line b{font-family:var(--mono);font-weight:500;font-size:14.5px;direction:ltr;unicode-bidi:isolate;user-select:all;word-break:break-all}
+.reach .line a.reach-link{color:inherit;text-decoration:none;border-radius:6px;transition:color .2s}
+.reach .line a.reach-link:hover b,.reach .line a.reach-link:focus-visible b{text-decoration:underline;text-underline-offset:3px}
+.reach .line a.reach-link:focus-visible{outline:2px solid var(--line2);outline-offset:3px}
+.reach .line b#mail{white-space:nowrap;word-break:normal}
+@media (max-width:480px){
+  .reach .line{gap:10px;padding-inline:14px 8px}
+  .reach .line b#mail{font-size:13px}
+}
 .copy{font:600 12px var(--body);background:rgba(255,255,255,.06);color:var(--fg);border:1px solid var(--line2);border-radius:999px;padding:6px 12px;cursor:pointer}
 .copy:hover{background:rgba(255,255,255,.12)}
 footer{border-top:1px solid var(--line);padding-block:30px;font-size:14px;color:var(--muted)}
@@ -783,8 +791,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <p class="muted rv">אחזור אליכם עם הצעה מסודרת תוך 24 שעות.</p>
     <div class="rv"><a class="btn btn-light beam mag" href="https://wa.me/972508822380?text=%D7%94%D7%99%D7%99%20%D7%A2%D7%99%D7%93%D7%9F%2C%20%D7%A8%D7%90%D7%99%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D" target="_blank" rel="noopener">לכתוב לי בוואטסאפ</a></div>
     <div class="reach rv">
-      <div class="line"><span>טלפון</span><b id="phone">050-882-2380</b><button class="copy" type="button" data-copy="phone">העתקה</button></div>
-      <div class="line"><span>מייל</span><b id="mail">idanvaknin45455@gmail.com</b><button class="copy" type="button" data-copy="mail">העתקה</button></div>
+      <div class="line"><span>טלפון</span><a class="reach-link" href="tel:+972508822380" aria-label="התקשרו לעידן 050-882-2380"><b id="phone">050-882-2380</b></a><button class="copy" type="button" data-copy="phone">העתקה</button></div>
+      <div class="line"><span>מייל</span><a class="reach-link" href="mailto:idanvaknin45455@gmail.com" aria-label="שלחו מייל לעידן"><b id="mail">idanvaknin45455@gmail.com</b></a><button class="copy" type="button" data-copy="mail">העתקה</button></div>
     </div>
   </div>
 </section>
