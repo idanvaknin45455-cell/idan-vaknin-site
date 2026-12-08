@@ -400,6 +400,40 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 /* perf: pause animations of sections that are off-screen */
 [data-vis="0"],[data-vis="0"] *,[data-vis="0"] *::before,[data-vis="0"] *::after{animation-play-state:paused!important}
 @media (max-width:760px){.orb .ring.r2{display:none}.orb .sat span{backdrop-filter:none;-webkit-backdrop-filter:none}}
+
+/* homepage (<=960px): smaller hero orb + tighter spacing so headline and primary CTA fit in the first mobile screen */
+@media (max-width:960px){
+  .hero{padding-block:86px 40px}
+  .orb{width:min(180px,48vw)}
+  .orb-wrap{margin-bottom:6px}
+  .hero-grid{gap:14px}
+  .hero-copy{gap:12px}
+  .hero .lede{font-size:17px;line-height:1.5}
+  .chip{padding:6px 14px 6px 12px;font-size:13px}
+  .hero-ctas{gap:10px}
+  .hero-ctas .btn{padding:13px 22px;font-size:15.5px}
+}
+/* short phones (e.g. 375x667): smaller orb without orbit labels, no ticker, so both hero CTAs sit above the Noa widget */
+@media (max-width:960px) and (max-height:820px){
+  .hero{padding-block:82px 32px}
+  .orb{width:min(112px,30vw)}
+  .orb .sat{display:none}
+  .orb .core b{font-size:24px}
+  .orb-wrap{margin-bottom:0}
+  .hero-grid{gap:8px}
+  .hero-copy{gap:10px}
+  .hero h1{font-size:40px}
+  .hero .lede{font-size:16px;line-height:1.45}
+  .hero-ctas .btn{padding:12px 22px}
+  .ticker{display:none}
+}
+/* mobile: extra footer space so the fixed WhatsApp button and Noa do not cover the footer text */
+@media (max-width:960px){ footer{padding-bottom:120px} }
+/* single testimonial: keep a readable width and center it */
+.quotes.single{grid-template-columns:minmax(0,760px);justify-content:center}
+
+.ruti-page-link{justify-self:start;margin-top:14px;font-size:15px;font-weight:600;color:var(--mint);text-decoration:none;border-bottom:1px solid rgba(94,240,192,.4)}
+.ruti-page-link:hover{border-bottom-color:var(--mint)}
 </style>
 <style>:root{padding:0}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 </head>
@@ -416,6 +450,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <nav class="nav" aria-label="ניווט ראשי">
         <a href="#system">המערכת</a>
         <a href="#live">רותי בפעולה</a>
+        <a href="/ruti/">רותי לקליניקות</a>
         <a href="#video">הסרטון</a>
         <a href="#build">שירותים</a>
         <a href="#work">עבודות</a>
@@ -427,7 +462,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <button class="menu-btn" id="menuBtn" type="button" aria-label="פתיחת תפריט" aria-expanded="false" aria-controls="mnav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
     </div>
     <nav class="mnav" id="mnav" aria-label="ניווט במובייל">
-      <a href="#system">המערכת</a><a href="#live">רותי בפעולה</a><a href="#video">הסרטון</a><a href="#build">שירותים</a><a href="#work">עבודות</a><a href="#about">עליי</a><a href="#faq">שאלות</a><a href="/articles/">מאמרים</a><a href="#contact">יצירת קשר</a>
+      <a href="#system">המערכת</a><a href="#live">רותי בפעולה</a><a href="/ruti/">רותי לקליניקות</a><a href="#video">הסרטון</a><a href="#build">שירותים</a><a href="#work">עבודות</a><a href="#about">עליי</a><a href="#faq">שאלות</a><a href="/articles/">מאמרים</a><a href="#contact">יצירת קשר</a>
     </nav>
   </div>
 </header>
@@ -555,6 +590,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
           <div><b>תזכורות אוטומטיות</b><span>יום לפני כל תור, כדי לצמצם אי-הגעה</span></div>
         </div>
         <a class="btn btn-light beam mag" href="https://wa.me/15188726702?text=%D7%94%D7%99%D7%99%20%D7%A8%D7%95%D7%AA%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%94%D7%AA%D7%A0%D7%A1%D7%95%D7%AA%20%D7%91%D7%9A%20%23s15799dae" target="_blank" rel="noopener">לשלוח לרותי הודעה עכשיו</a>
+        <a class="ruti-page-link" href="/ruti/">לעמוד של רותי לקליניקות ←</a>
       </article>
 
       <article class="tile rv" id="crm">
@@ -676,16 +712,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <!-- QUOTES -->
 <section style="padding-top:0">
-  <div class="wrap quotes">
+  <div class="wrap quotes single">
     <figure class="rv">
       <span class="qm" aria-hidden="true">״</span>
       <blockquote>מקצוען, אתה יצא לך הצגה. אני לא מאמין איך עשית את זה. אתה מפתיע כל פעם מחדש.</blockquote>
       <figcaption><i>מ</i>לקוח, מגידש עבודות עפר · בוואטסאפ</figcaption>
-    </figure>
-    <figure class="rv">
-      <span class="qm" aria-hidden="true">״</span>
-      <blockquote>שירות מצוין, מענה לכל שאלה. אתר מטורף ומקצועי שהביא לי מלא לקוחות ועבודה. תודה!</blockquote>
-      <figcaption><i>L</i>לקוחה, LEE Nails · בוואטסאפ</figcaption>
     </figure>
   </div>
 </section>
@@ -1055,7 +1086,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 })();
 </script>
 <!-- Noa voice assistant (ElevenLabs) -->
-<elevenlabs-convai agent-id="agent_0901m9a8jppafcmbps2t9n1z9a0a"></elevenlabs-convai>
+<!-- Noa: desktop = bottom center (clear of the Ruti demo phone corner); mobile = visual bottom-right (RTL flips bottom-left), opposite the WhatsApp FAB -->
+<elevenlabs-convai agent-id="agent_0901m9a8jppafcmbps2t9n1z9a0a" placement="bottom-left"></elevenlabs-convai>
+<script>if(matchMedia('(min-width:961px)').matches)document.querySelector('elevenlabs-convai').setAttribute('placement','bottom');</script>
 <script src="https://unpkg.com/@elevenlabs/convai-widget-embed" async type="text/javascript"></script>
 </body>
 </html>
