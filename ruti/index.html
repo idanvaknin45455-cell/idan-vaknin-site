@@ -26,7 +26,8 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;700;800&family=Assistant:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;700;800&family=Assistant:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;700;800&family=Assistant:wght@400;500;600;700&display=swap"></noscript>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -106,7 +107,7 @@
           "name": "רותי מחליפה את המזכירה?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "לא נועדה להחליף מגע אנושי. רותי לוקחת את העבודה החוזרת: שאלות על שעות וכתובת, תיאום תורים ותזכורות. את השיחות שדורשות אדם היא מעבירה, והצוות שלכם מקבל יותר זמן לאנשים שמגיעים לקליניקה."
+            "text": "רותי לא נועדה להחליף מגע אנושי. רותי לוקחת את העבודה החוזרת: שאלות על שעות וכתובת, תיאום תורים ותזכורות. את השיחות שדורשות אדם היא מעבירה, והצוות שלכם מקבל יותר זמן לאנשים שמגיעים לקליניקה."
           }
         },
         {
@@ -229,6 +230,8 @@ footer a{color:var(--fg)}
  .top .btn{width:auto}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}.btn:hover{transform:none}}
+/* anchors land below the sticky header (69px) + gap */
+section[id],main[id],article[id]{scroll-margin-top:84px}
 </style>
 <!-- Google Ads tag + WhatsApp click conversion -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18554287737"></script>
@@ -264,7 +267,7 @@ document.addEventListener('click', function (e) {
         <a class="btn btn-ghost" href="https://wa.me/15188726702?text=%D7%94%D7%99%D7%99%20%D7%A8%D7%95%D7%AA%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%94%D7%AA%D7%A0%D7%A1%D7%95%D7%AA%20%D7%91%D7%9A" target="_blank" rel="noopener">לנסות את רותי בוואטסאפ</a>
         <a class="btn btn-ghost" href="https://wa.me/972508822380?text=%D7%94%D7%99%D7%99%20%D7%A2%D7%99%D7%93%D7%9F%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%94%D7%A9%D7%90%D7%99%D7%A8%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%9B%D7%93%D7%99%20%D7%A9%D7%AA%D7%97%D7%96%D7%95%D7%A8%20%D7%90%D7%9C%D7%99%D7%99%20%D7%9C%D7%92%D7%91%D7%99%20%D7%A8%D7%95%D7%AA%D7%99.%20%D7%94%D7%A9%D7%9D%20%D7%A9%D7%9C%D7%99%3A%20%0A%D7%A9%D7%9D%20%D7%94%D7%A2%D7%A1%D7%A7%3A%20" target="_blank" rel="noopener">להשאיר פרטים ועידן יחזור אליכם</a>
       </div>
-      <p class="note">דמו חינם של 20 דקות, והצעה מסודרת תוך 24 שעות. לא בא לכם לכתוב עכשיו? השאירו פרטים אצלי ועידן יחזור אליכם.</p>
+      <p class="note">דמו חינם של 20 דקות, והצעה מסודרת תוך 24 שעות. לא בא לכם לכתוב עכשיו? השאירו פרטים ואחזור אליכם.</p>
     </div>
     <div class="poster"><img src="../ruti-poster.jpg" width="480" height="853" alt="איור של רותי, סוכנת וואטסאפ לקליניקות: מטפלת בקליניקה ועל השולחן הודעה חדשה בטלפון, אפשר לקבוע תור" fetchpriority="high"></div>
   </div>
@@ -282,7 +285,7 @@ document.addEventListener('click', function (e) {
         <h3>איך זה נראה היום</h3>
         <ul>
           <li>פניות בערב ובסופי שבוע שמחכות לתשובה עד הבוקר</li>
-          <li>תורים שנשכחים, ואי הגעות שאפשר היה למנוע בתזכורת</li>
+          <li>תורים שנשכחים, ואי-הגעות שאפשר היה למנוע בתזכורת</li>
           <li>מזכירה יקרה, או אין מזכירה בכלל</li>
           <li>וואטסאפ אחד שהפך לבלגן של שיחות, תורים והודעות קוליות</li>
         </ul>
@@ -338,7 +341,7 @@ document.addEventListener('click', function (e) {
       </div>
     </div>
     <ul class="points">
-      <li>סיכום שיחה לכל פנייה, כדי שלא צריך לקרוא את כל הצ'אט</li>
+      <li>סיכום שיחה לכל פנייה, כדי שלא תצטרכו לקרוא את כל הצ'אט</li>
       <li>תורים, לידים ומשימות במקום אחד, בעברית</li>
       <li>העברות לאדם מסומנות, כך שלא מפספסים מה שדחוף</li>
     </ul>
@@ -355,7 +358,7 @@ document.addEventListener('click', function (e) {
       <details class="q"><summary>מה רותי עושה בפועל?</summary><p>רותי היא סוכנת AI שעובדת בוואטסאפ של הקליניקה. היא עונה על שאלות נפוצות, בודקת את היומן, קובעת ומשנה תורים ושולחת תזכורות. היא עושה את זה גם בערב, בסופי שבוע ובזמן שאתם בטיפול.</p></details>
       <details class="q"><summary>מה קורה כשהשיחה רגישה או דחופה?</summary><p>שיחות כאלה לא נשארות אצל רותי. כשמישהו כותב על כאב חזק, מצוקה, תלונה או כל נושא שדורש שיקול דעת, רותי מעבירה את השיחה לאדם בקליניקה ומשאירה לו סיכום, כדי שלא יצטרכו לשאול הכול מההתחלה.</p></details>
       <details class="q"><summary>מה לגבי פרטיות של מי שפונה לקליניקה?</summary><p>זה נושא שעוברים עליו יחד בדמו. אפשר להגדיר מה רותי שואלת, ולהשאיר בחוץ מידע רפואי שאין צורך לאסוף בצ&#x27;אט. אנחנו לא מבטיחים עמידה בדרישות רגולציה, והאחריות על המידע בקליניקה נשארת אצלכם, לכן כדאי להתייעץ עם הגורם המקצועי שלכם לגבי הנהלים.</p></details>
-      <details class="q"><summary>רותי מחליפה את המזכירה?</summary><p>לא נועדה להחליף מגע אנושי. רותי לוקחת את העבודה החוזרת: שאלות על שעות וכתובת, תיאום תורים ותזכורות. את השיחות שדורשות אדם היא מעבירה, והצוות שלכם מקבל יותר זמן לאנשים שמגיעים לקליניקה.</p></details>
+      <details class="q"><summary>רותי מחליפה את המזכירה?</summary><p>רותי לא נועדה להחליף מגע אנושי. רותי לוקחת את העבודה החוזרת: שאלות על שעות וכתובת, תיאום תורים ותזכורות. את השיחות שדורשות אדם היא מעבירה, והצוות שלכם מקבל יותר זמן לאנשים שמגיעים לקליניקה.</p></details>
       <details class="q"><summary>איך רותי יודעת מה לענות?</summary><p>מגדירים יחד איתכם את המידע של הקליניקה: טיפולים, שעות פעילות, כתובת, שאלות נפוצות והנחיות לפני ואחרי טיפול. כשרותי לא בטוחה או שאין לה תשובה, היא לא ממציאה. היא מעבירה לאדם.</p></details>
       <details class="q"><summary>איך מתחילים, ומה קורה בדמו?</summary><p>כותבים לי בוואטסאפ או מתנסים ישירות ברותי. בדמו של 20 דקות אני מראה איך רותי עובדת על סוג הקליניקה שלכם, ואחרי הדמו אתם מקבלים הצעת מחיר מסודרת תוך 24 שעות. הדמו חינם ולא מחייב.</p></details>
     </div>
