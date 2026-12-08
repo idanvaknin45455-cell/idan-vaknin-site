@@ -30,7 +30,8 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "he", "mainEntity": [{"@type": "Question", "name": "כמה זמן לוקח לבנות אתר או סוכן וואטסאפ?", "acceptedAnswer": {"@type": "Answer", "text": "גרסה ראשונה שאפשר ללחוץ עליה מוכנה תוך שבוע. משם ממשיכים לדייק יחד לפי מה שקורה כשלקוחות מתחילים להשתמש בה."}}, {"@type": "Question", "name": "האם רותי מתאימה לקליניקה או לעסק טיפולים?", "acceptedAnswer": {"@type": "Answer", "text": "כן. רותי בנויה במיוחד לעסקים שחיים מתורים: קליניקות, מכוני יופי, פיזיותרפיה וטיפולים משלימים. היא עונה בוואטסאפ גם מחוץ לשעות הפעילות, קובעת תור מול היומן, שולחת תזכורות ומעבירה אליכם שיחות שדורשות בן אדם."}}, {"@type": "Question", "name": "האם רותי כוללת CRM?", "acceptedAnswer": {"@type": "Answer", "text": "כן. כל עסק שעובד עם רותי מקבל גישה לרותי CRM, שמנהל את הלידים והפגישות אוטומטית, בלי תוספת תשלום."}}, {"@type": "Question", "name": "אני לא טכני בכלל. זו בעיה?", "acceptedAnswer": {"@type": "Answer", "text": "לא. השיחה הראשונה היא על התפעול היומיומי שלכם, לא על טכנולוגיה. אני מתרגם את זה לכלי שעובד, ואתם לא צריכים להבין קוד כדי להשתמש בו."}}, {"@type": "Question", "name": "מה קורה אחרי שהכלי עולה לאוויר?", "acceptedAnswer": {"@type": "Answer", "text": "אני נשאר בליווי: חיבור לדומיין, לוואטסאפ ול-CRM, ותיקונים קטנים אחרי שהלקוחות האמיתיים מתחילים להשתמש. שם בדרך כלל מתגלה מה עוד צריך לדייק."}}, {"@type": "Question", "name": "אפשר להתחיל רק עם אתר ולהוסיף סוכן בהמשך?", "acceptedAnswer": {"@type": "Answer", "text": "בהחלט. הרבה לקוחות מתחילים עם אתר או דף נחיתה, ומוסיפים אוטומציה או סוכן AI כשהעסק מוכן לזה."}}, {"@type": "Question", "name": "איך התמחור עובד?", "acceptedAnswer": {"@type": "Answer", "text": "לפי היקף הפרויקט. אחרי שיחת 20 הדקות מקבלים הצעת מחיר מסודרת תוך 24 שעות, בלי הפתעות בהמשך."}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;700;800&family=Assistant:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;700;800&family=Assistant:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;700;800&family=Assistant:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
 <style>
 /* Layout: single dark world. Particle streams converge on Ruti's core in the hero, light beams carry data between tools, a live chat drives a synced system log, spotlight bento, tilt work cards, glowing contact. */
 @property --a{syntax:'<angle>';initial-value:0deg;inherits:false}
@@ -437,6 +438,16 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 }
 /* mobile: extra footer space so the fixed WhatsApp button and Noa do not cover the footer text */
 @media (max-width:960px){ footer{padding-bottom:120px} }
+/* round 3: anchors land below the fixed header (80px) + gap */
+section[id],main[id]{scroll-margin-top:96px}
+/* round 3 (<=960px): extra bottom space so Noa / WhatsApp FAB never leave content permanently covered */
+@media (max-width:960px){
+  .marquee{margin-bottom:64px}
+  #faq{padding-bottom:calc(clamp(80px,11vw,150px) + 64px)}
+  #about{padding-bottom:calc(clamp(80px,11vw,150px) + 64px)}
+  .portrait .cap{bottom:24px}
+}
+@media (max-width:960px) and (max-height:820px){.hero{padding-block:82px 14px}}
 /* single testimonial: keep a readable width and center it */
 .quotes.single{grid-template-columns:minmax(0,760px);justify-content:center}
 
@@ -655,13 +666,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     </div>
     <div class="work">
       <article class="card tilt rv">
-        <div class="shot nails"><span class="url">lee-nails-lod.idanvaknin45455.chatgpt.site</span><b>LEE Nails</b><small>בניית ציפורניים · לוד</small></div>
+        <div class="shot nails"><span class="url">lee-nails-lod.idanvaknin45455.chatgpt.site</span><b>LEE Nails</b><small>הדגמה חיה · סטודיו ציפורניים</small></div>
         <div class="in">
-          <span class="kind">WEBSITE</span>
-          <h3>LEE Nails</h3>
-          <p>אתר מלא לקליניקת ציפורניים בלוד: מחירון מפורט, המלצות אמיתיות, פרטי קשר ומיקום, ב-RTL מלא.</p>
-          <div class="tags"><span>עיצוב מערכתי</span><span>RTL</span><span>המרת לקוחות</span></div>
-          <a class="go" href="https://lee-nails-lod.idanvaknin45455.chatgpt.site/" target="_blank" rel="noopener">פתיחת האתר החי <span>←</span></a>
+          <span class="kind">הדגמה חיה</span>
+          <h3>LEE Nails · הדגמה חיה</h3>
+          <p>הדגמה חיה של מאיה, סוכנת וואטסאפ לסטודיו ציפורניים: אתר עם מחירון, פרטי קשר ומיקום, ותקשורת עם לקוחות וקביעת תורים בוואטסאפ.</p>
+          <div class="tags"><span>הדגמה חיה</span><span>וואטסאפ</span><span>RTL</span></div>
+          <a class="go" href="https://lee-nails-lod.idanvaknin45455.chatgpt.site/" target="_blank" rel="noopener">פתיחת אתר ההדגמה <span>←</span></a>
+          <a class="go" href="https://wa.me/19784854527?text=%D7%94%D7%99%D7%99%2C%20%D7%A8%D7%90%D7%99%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A0%D7%A1%D7%95%D7%AA%20%D7%90%D7%AA%20%D7%94%D7%94%D7%93%D7%92%D7%9E%D7%94%20%D7%A9%D7%9C%20%D7%9E%D7%90%D7%99%D7%94" target="_blank" rel="noopener" style="margin-top:10px">לנסות את מאיה בוואטסאפ <span>←</span></a>
         </div>
       </article>
       <article class="card tilt rv">
@@ -800,7 +812,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </main>
 
 <footer>
-  <div class="wrap"><span>© <span id="yr">2026</span> עידן וקנין · הטמעת AI, אוטומציות, סוכני וואטסאפ ו-CRM · ישראל</span><span class="mono">idanvaknin.com</span></div>
+  <div class="wrap"><span>© <span id="yr">2026</span> עידן וקנין · הטמעת AI, אוטומציות, סוכני וואטסאפ ו-CRM · ישראל · <a href="privacy/">מדיניות פרטיות</a></span><span class="mono">idanvaknin.com</span></div>
 </footer>
 <a class="fab" id="fab" href="https://wa.me/972508822380?text=%D7%94%D7%99%D7%99%20%D7%A2%D7%99%D7%93%D7%9F%2C%20%D7%A8%D7%90%D7%99%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D" target="_blank" rel="noopener" aria-label="שליחת הודעה בוואטסאפ"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.2-.4.2-.4.7-1.2.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.1 5.1 0 001.1 2.7 11.7 11.7 0 004.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.2-1.2-.2-.2-.5-.3z"/></svg></a>
 </div>
@@ -1097,6 +1109,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <!-- Noa: desktop = bottom center (clear of the Ruti demo phone corner); mobile = visual bottom-right (RTL flips bottom-left), opposite the WhatsApp FAB -->
 <elevenlabs-convai agent-id="agent_0901m9a8jppafcmbps2t9n1z9a0a" placement="bottom-left"></elevenlabs-convai>
 <script>if(matchMedia('(min-width:961px)').matches)document.querySelector('elevenlabs-convai').setAttribute('placement','bottom');</script>
-<script src="https://unpkg.com/@elevenlabs/convai-widget-embed" async type="text/javascript"></script>
+<script>
+/* Noa widget script: load ~3s after window load, when the browser is idle (requestIdleCallback, 3s timeout), so its ~1.5MB does not compete with first paint */
+(function(){
+  function load(){var s=document.createElement('script');s.src='https://unpkg.com/@elevenlabs/convai-widget-embed';s.async=true;s.type='text/javascript';document.body.appendChild(s);}
+  function schedule(){setTimeout(function(){if('requestIdleCallback' in window){requestIdleCallback(load,{timeout:3000});}else{load();}},3000);}
+  if(document.readyState==='complete'){schedule();}else{window.addEventListener('load',schedule);}
+})();
+</script>
 </body>
 </html>

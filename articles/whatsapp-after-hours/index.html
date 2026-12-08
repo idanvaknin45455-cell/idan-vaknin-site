@@ -21,7 +21,8 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","inLanguage":"he","headline":"אחרי 16:00, מי עונה לוואטסאפ של הקליניקה?","description":"המזכירה מסיימת את יומה, אבל הפניות ממשיכות להגיע בערב ובסוף השבוע. איך סוכנת וואטסאפ חכמה עונה לכל פנייה, קובעת תור מול היומן ומעבירה שאלות רפואיות לצוות.","image":"https://idanvaknin.com/articles/whatsapp-after-hours/hero.jpg","datePublished":"2026-10-19","dateModified":"2026-10-19","author":{"@type":"Person","name":"עידן וקנין","url":"https://idanvaknin.com/"},"publisher":{"@type":"ProfessionalService","name":"עידן וקנין | AI לעסקים","url":"https://idanvaknin.com/"},"mainEntityOfPage":"https://idanvaknin.com/articles/whatsapp-after-hours/"}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;700;800&family=Assistant:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;700;800&family=Assistant:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;700;800&family=Assistant:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
 <style>
 :root{
   color-scheme:dark;
@@ -93,6 +94,8 @@ footer{border-top:1px solid var(--line);padding-block:30px;font-size:14px;color:
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .fab{position:fixed;z-index:45;bottom:calc(18px + env(safe-area-inset-bottom, 0px));left:calc(18px + env(safe-area-inset-left, 0px));width:58px;height:58px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(37,211,102,.6)}
 .fab svg{width:28px;height:28px}
+/* anchors land below the sticky header (80px fixed) + gap */
+section[id],main[id],article[id]{scroll-margin-top:96px}
 </style>
 </head>
 <body>
